@@ -1,0 +1,101 @@
+:root { /* Racine CSS : définit les styles globaux hérités par tout le site */
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; /* Police par défaut de toute l’application */
+  color: #111; /* Couleur par défaut du texte */
+}
+body { /* Corps de la page : contient toute l’interface */
+  margin: 0; /* Supprime les marges par défaut du navigateur */
+  padding: 0; /* Supprime les espacements internes */
+  background-image: url('fond.png'); /* Image de fond principale */
+  background-size: cover; /* L’image couvre tout l’écran */
+  background-position: center; /* Centre l’image */
+  background-attachment: fixed; /* L’image reste fixe au scroll */
+  background-repeat: no-repeat; /* Empêche la répétition de l’image */
+  height: 100vh; /* Hauteur = 100% de l’écran */
+  width: 100vw; /* Largeur = 100% de l’écran */
+  overflow-x: hidden; /* Supprime le scroll horizontal */
+}
+.Tesline1 { /* Conteneur principal de toute l’application */
+  display: flex; /* Active Flexbox */
+  flex-direction: column; /* Organisation verticale des blocs */
+  width: 100%; /* Largeur totale */
+  min-height: 100vh; /* Hauteur minimale écran */
+  margin: 0; /* Supprime les marges */
+  background: transparent; /* Fond transparent pour voir l’image */
+  padding: 1.2rem; /* Espacement interne */
+  box-sizing: border-box; /* Inclut padding dans les dimensions */
+  gap: 10px; /* Espacement entre sections */
+}
+.Tesline-Logo-Container { /* Conteneur du logo */
+  display: flex; /* Flexbox */
+  justify-content:right; /* Aligne le logo à droite */
+}
+.Tesline-Logo { /* Image du logo */
+  max-width: 110px; /* Taille maximale du logo */
+  height: auto; /* Garde les proportions */
+}
+#Tesline3 { /* Canvas utilisé pour le nuage de mots */
+  width: 100%; /* Largeur complète */
+  height: 45vh; /* Hauteur = 40% de l’écran */
+  border: 1px dashed rgba(255,255,255,0.2); /* Bordure légère de repère */
+  background: rgba(255, 255, 255, 0.9); /* Fond clair pour visibilité */
+  margin-top: 0; /* Aucun espace au-dessus */
+}
+.Tesline6 textarea { /* Zone de texte où l’utilisateur colle le texte */
+  width: 100%; /* Largeur complète */
+  padding: 0.6rem; /* Espacement interne */
+  font-size: 0.95rem; /* Taille du texte */
+  height: 210px; /* Hauteur fixe */
+  resize: vertical; /* Autorise redimensionnement vertical */
+  box-sizing: border-box; /* Calcul correct des dimensions */
+  background: rgba(255, 255, 255, 0.8); /* Fond semi-transparent */
+}
+.Tesline8 label { /* Labels des champs (fichier, options) */
+  font-size: 1.7rem; /* Texte grand */
+  font-weight: 800; /* Texte très gras */
+  margin-top: 10px; /* Espace au-dessus */
+  margin-bottom: 10px; /* Espace en dessous */
+  color: rgb(3, 2, 2); /* Couleur sombre lisible */
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5); /* Ombre pour lisibilité */
+  gap: 10px; /* Espacement interne */
+}
+#Tesline9 { /* Champ input type file */
+  font-size: 1.7rem; /* Taille du texte */
+  cursor: pointer; /* Curseur main */
+  gap: 10px; /* Espacement */
+  font-size: 1.5rem; /* Taille finale */
+  color:#1b90b3; /* Couleur bleue */
+}
+button { /* Style général de tous les boutons */
+  margin-right: 0.8rem; /* Espace entre boutons */
+  padding: 0.8rem 0.9rem; /* Taille interne */
+  border: none; /* Supprime bordure */
+  border-radius: 15px; /* Coins arrondis */
+  background: rgba(218, 184, 184, 0.9); /* Couleur du bouton */
+  color: rgb(8, 8, 8); /* Couleur du texte */
+  cursor: pointer; /* Curseur main */
+  width: 13%; /* Largeur fixe */
+  font-weight: bold; /* Texte en gras */
+  font-size:1.4rem; /* Taille du texte */
+}
+button#Tesline11 { background: rgba(218, 184, 184, 0.9); margin-top: 10px; } /* Bouton “Effacer tout” */
+.Tesline12 { margin-top: 0.6rem; } /* Conteneur des options (marge) */
+.Tesline12 { margin-top: 1rem; display: flex; gap: 20px; } /* Organisation horizontale des options */
+.Tesline12 label { /* Labels des cases à cocher */
+  font-size: 1.5rem; /* Taille du texte */
+  font-weight: bold; /* Texte en gras */
+  display: flex; /* Aligne checkbox + texte */
+  align-items: center; /* Centrage vertical */
+  cursor: pointer; /* Curseur main */
+  color: rgb(23, 21, 21); /* Couleur du texte */
+}
+.Tesline5 { /* Zone d’affichage des fréquences (Top 30) */
+  white-space: pre-wrap; /* Respecte les retours à la ligne du JS (\n) */
+  background: rgb(255, 255, 255); /* Fond blanc */
+  padding: 1rem; /* Espacement interne */
+  border-radius: 6px; /* Coins arrondis */
+  border: 1px solid #eee; /* Bordure légère */
+  max-height: 250px; /* Hauteur maximale */
+  overflow: auto; /* Scroll si dépassement */
+  font-size: 1.4rem; /* Texte agrandi */
+  font-weight: bold; /* Texte en gras */
+}

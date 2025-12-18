@@ -1,0 +1,82 @@
+<!doctype html> 
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Analyse de Texte & Nuage de Mots</title>
+    <link rel="stylesheet" href="style.css"> 
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wordcloud2.js/1.0.6/wordcloud2.min.js"></script>
+    <!-- Importation de la bibliothèque WordCloud pour générer le nuage de mots -->
+</head>
+
+<body>
+<!-- Corps du document, contenu visible -->
+    <main class="Tesline1">
+    <!-- Conteneur principal de l’application -->
+        <header class="Tesline-Logo-Container">
+        <!-- En-tête contenant le logo -->
+
+            <img src="logo.png" alt="Logo" class="Tesline-Logo">
+            <!-- Image du logo -->
+        </header>
+        
+        <section class="Tesline2">
+        <!-- Section dédiée à l’affichage du nuage de mots -->
+            <h1 width="10">Nuage de Mots </h1>
+            <!-- Titre principal -->
+            <canvas id="Tesline3" width="900" height="420"></canvas>
+            <!-- Zone canvas utilisée pour dessiner le nuage de mots -->
+            <div class="Tesline15">
+            <!-- Conteneur pour le bouton et l’affichage des fréquences -->
+                <button id="Tesline16">Voir les Fréquences (Top 30)</button>
+                <!-- Bouton pour afficher les mots les plus fréquents -->
+                <div id="Tesline17" style="display: none;">
+                <!-- Zone cachée qui affiche les fréquences -->
+                    <h3>Fréquences (Top 30)</h3>
+                    <!-- Sous-titre -->
+                    <pre id="Tesline4" class="Tesline5"></pre>
+                    <!-- Zone d’affichage formatée des fréquences -->
+                </div>
+            </div>
+        </section>
+
+        <section class="Tesline6">
+        <!-- Section dédiée à l’entrée du texte et aux options -->
+            <textarea id="Tesline7" placeholder="Collez ici votre texte..." rows="8"></textarea>
+            <!-- Zone de saisie du texte à analyser -->
+            <div class="Tesline8">
+            <!-- Conteneur pour le téléchargement de fichier -->
+                <label for="Tesline9">téléverser un fichier :</label>
+                <!-- Étiquette du champ fichier -->
+                <input type="file" id="Tesline9" />
+                <!-- Champ pour importer un fichier texte -->
+            </div>
+
+            <div class="Tesline8">
+            <!-- Conteneur des boutons d’action -->
+                <button id="Tesline10">Traiter</button>
+                <!-- Bouton pour lancer l’analyse -->
+                <button id="Tesline11">Effacer tout</button>
+                <!-- Bouton pour réinitialiser les champs -->
+            </div>
+
+            <div class="Tesline12">
+            <!-- Conteneur des options -->
+                <label>
+                    <input type="checkbox" id="Tesline13" checked />
+                    Retirer mots vides
+                </label>
+                <!-- Option pour supprimer les mots courants (stop words) -->
+                <label>
+                    <input type="checkbox" id="Tesline14" checked />
+                    Ignorer mots courts (&lt; 2)
+                </label>
+                <!-- Option pour ignorer les mots très courts -->
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <!-- Lien vers le fichier JavaScript principal -->
+</body>
+</html>
